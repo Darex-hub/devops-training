@@ -1,0 +1,18 @@
+#!/bin/bash
+
+# Get the Git username from local config
+LOCAL_USER=$(HP@darex)
+
+# Prompt the user to input their GitHub username
+echo "Darex-hub:"
+read GITHUB_USER
+
+# Compare the two usernames
+echo "Your local Git username is: $LOCAL_USER"
+echo "Your GitHub username is: $GITHUB_USER"
+
+if [ "$LOCAL_USER" == "$GITHUB_USER" ]; then
+    echo "They match! Your Git username is the same on both your local machine and GitHub."
+else
+    echo "They don't match. You might want to update your local Git username or verify your GitHub account details."
+fi
