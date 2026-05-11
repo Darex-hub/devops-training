@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# Simple script to display personal info
+NAME="Darex"
+AGE=25
+CITY="Lagos"
+COUNTRY="Nigeria"
+
+echo "My name is $NAME."
+echo "I am $AGE years old."
+echo "I live in $CITY, $COUNTRY."
